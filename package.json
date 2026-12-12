@@ -1,0 +1,31 @@
+{
+  "name": "invoice-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "tsx src/demo.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "samples": "node scripts/generate-samples.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pdfkit": "^0.17.7",
+    "pdfkit": "^0.21.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "dotenv": "^18.0.10",
+    "openai": "^7.74.0",
+    "unpdf": "^3.1.0"
+  },
+  "description": "An AI agent that reads supplier invoice PDFs and drafts bills in a mock accounting API, or hands them to a human.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}
