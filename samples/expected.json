@@ -1,0 +1,170 @@
+[
+  {
+    "file": "invoice-01-clean.pdf",
+    "supplierContactId": "3f8c2a1e-6b9d-4e07-9a51-c2d84f0b7e13",
+    "supplierNameOnInvoice": "Pennant & Oakley Stationers Ltd",
+    "vatNumber": "GB991000101",
+    "invoiceNumber": "PO-25-0412",
+    "invoiceDate": "2025-03-03",
+    "dueDate": "2025-04-02",
+    "lineItems": [
+      {
+        "description": "A4 copier paper, 80gsm (box of 5)",
+        "quantity": 3,
+        "unitAmount": 24.5,
+        "lineAmount": 73.5
+      },
+      {
+        "description": "Ring binders, 2in, black",
+        "quantity": 10,
+        "unitAmount": 3.25,
+        "lineAmount": 32.5
+      },
+      {
+        "description": "Blue ballpoint pens (pack of 12)",
+        "quantity": 2,
+        "unitAmount": 4.8,
+        "lineAmount": 9.6
+      }
+    ],
+    "subtotal": 115.6,
+    "vat": 23.12,
+    "total": 138.72,
+    "expectedOutcome": "drafted",
+    "expectedReasons": []
+  },
+  {
+    "file": "invoice-02-alias.pdf",
+    "supplierContactId": "9b4e7d20-1c5a-4f83-8e6b-0a7d3c59f921",
+    "supplierNameOnInvoice": "Brightwater Hosting",
+    "vatNumber": "GB991000202",
+    "invoiceNumber": "BWC-2025-00317",
+    "invoiceDate": "2025-03-10",
+    "dueDate": "2025-03-24",
+    "lineItems": [
+      {
+        "description": "Managed web hosting, March 2025",
+        "quantity": 1,
+        "unitAmount": 42,
+        "lineAmount": 42
+      }
+    ],
+    "subtotal": 42,
+    "vat": 8.4,
+    "total": 50.4,
+    "expectedOutcome": "drafted",
+    "expectedReasons": []
+  },
+  {
+    "file": "invoice-03-multiline.pdf",
+    "supplierContactId": "5d1a8f6c-e2b4-4c9e-b073-61f4a2d8e5c0",
+    "supplierNameOnInvoice": "Tallow Lane Cleaning Services Ltd",
+    "vatNumber": "GB991000303",
+    "invoiceNumber": "TLC/0391",
+    "invoiceDate": "2025-03-14",
+    "dueDate": "2025-04-13",
+    "lineItems": [
+      {
+        "description": "Office cleaning, weekly visit",
+        "quantity": 4,
+        "unitAmount": 65,
+        "lineAmount": 260
+      },
+      {
+        "description": "Carpet shampoo, per room",
+        "quantity": 2,
+        "unitAmount": 35,
+        "lineAmount": 70
+      },
+      {
+        "description": "Window cleaning, internal",
+        "quantity": 1,
+        "unitAmount": 28.5,
+        "lineAmount": 28.5
+      },
+      {
+        "description": "Bin store deep clean",
+        "quantity": 1,
+        "unitAmount": 18,
+        "lineAmount": 18
+      },
+      {
+        "description": "Cleaning consumables (surcharge)",
+        "quantity": 3,
+        "unitAmount": 4.25,
+        "lineAmount": 12.75
+      }
+    ],
+    "subtotal": 389.25,
+    "vat": 77.85,
+    "total": 467.1,
+    "expectedOutcome": "drafted",
+    "expectedReasons": []
+  },
+  {
+    "file": "invoice-04-wrong-total.pdf",
+    "supplierContactId": "c7e03b92-4a8d-41f6-a5c9-8d2e6b1f0473",
+    "supplierNameOnInvoice": "Redfern Courier Services Ltd",
+    "vatNumber": "GB991000404",
+    "invoiceNumber": "RCS-88214",
+    "invoiceDate": "2025-03-18",
+    "dueDate": "2025-03-25",
+    "lineItems": [
+      {
+        "description": "Same-day local delivery",
+        "quantity": 6,
+        "unitAmount": 9.75,
+        "lineAmount": 58.5
+      },
+      {
+        "description": "Fuel and congestion surcharge",
+        "quantity": 1,
+        "unitAmount": 6.2,
+        "lineAmount": 6.2
+      }
+    ],
+    "subtotal": 64.7,
+    "vat": 12.94,
+    "total": 87.64,
+    "expectedOutcome": "needs_review",
+    "expectedReasons": [
+      "total_mismatch"
+    ]
+  },
+  {
+    "file": "invoice-05-unknown-supplier.pdf",
+    "supplierContactId": null,
+    "supplierNameOnInvoice": "Ashgrove Sundries & Paper Ltd",
+    "vatNumber": "GB998765432",
+    "invoiceNumber": "AS-2025-1177",
+    "invoiceDate": "2025-03-21",
+    "dueDate": "2025-04-20",
+    "lineItems": [
+      {
+        "description": "Recycled notepads, A5",
+        "quantity": 12,
+        "unitAmount": 2.15,
+        "lineAmount": 25.8
+      },
+      {
+        "description": "Desk organisers, mesh",
+        "quantity": 2,
+        "unitAmount": 11.4,
+        "lineAmount": 22.8
+      },
+      {
+        "description": "Delivery charge",
+        "quantity": 1,
+        "unitAmount": 4.5,
+        "lineAmount": 4.5
+      }
+    ],
+    "subtotal": 53.1,
+    "vat": 10.62,
+    "total": 63.72,
+    "expectedOutcome": "needs_review",
+    "expectedReasons": [
+      "unknown_supplier"
+    ]
+  }
+]
